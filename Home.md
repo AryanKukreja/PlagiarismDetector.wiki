@@ -8,4 +8,5 @@ I would like for this project to expand into a repository for holding other kind
 
 ## Credits
 **Author**: Aryan Kukreja
+
 **Course**: SOFE 3770 - Design and Analysis of Algorithms (Ontario Tech University)
