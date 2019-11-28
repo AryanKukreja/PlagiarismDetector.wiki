@@ -6,5 +6,6 @@ This project was completed as part of a university-level Algorithms course for c
 ### Future Motivation
 I would like for this project to expand into a repository for holding other kinds of plagiarism algorithms, even those that encompass machine or deep learning, in the future.
 
-## Authors
-Aryan Kukreja
+## Credits
+**Author**: Aryan Kukreja
+**Course**: SOFE 3770 - Design and Analysis of Algorithms (Ontario Tech University)
